@@ -1,0 +1,5 @@
+hyperliquid:
+  api_base: https://api.hyperliquid.xyz
+  ws_url: wss://api.hyperliquid.xyz/ws
+hyperevm:
+  rpc_url: https://rpc.hyperliquid.xyz/evm
