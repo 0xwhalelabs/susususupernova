@@ -1,0 +1,10 @@
+base_asset: USDC
+min_edge_bps: 12
+min_edge_usd: 50
+max_notional_per_trade: 5000
+inventory_bands:
+  default:
+    core_min: 1000
+    core_max: 5000
+    evm_min: 1000
+    evm_max: 5000

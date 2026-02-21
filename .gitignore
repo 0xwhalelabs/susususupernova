@@ -1,0 +1,12 @@
+# Rust
+**/target/
+
+# Local env
+.env
+
+# Runtime data
+data/*.db
+data/*.sqlite
+
+# Node
+node_modules/
